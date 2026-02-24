@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="body3">
+    <div class="container3">
+        <h2>Create Your Account</h2>
+        <p>Join the Southern Delta University campus community to report or claim items</p>
+        <form action="" class="form">
+            <div class="name">
+                <div class="firstname">
+                    <label for="FirstName">First Name</label>
+                    <input type="text" id="firstName" placeholder="Stella">
+                </div>
+                <div class="lastname">
+                    <label for="LastName">LastName</label>
+                    <input type="text" id="lastName" placeholder="Diamond"><br>
+                </div>
+            </div>
+            <div class="matno">
+            <label for="Mat_No">Student Mat_No or Staff ID</label>
+            <input type="text" id="matNo" placeholder="e.g. SDU/2025/001">
+            </div>
+            <div class="number">
+            <label for="Phone Number">Phone Number</label>
+            <input type="number" id="phoneNumber" placeholder="+234 704 328 1436">
+            </div>
+            <div class="pass">
+            <label for="Password">Password</label>
+            <input type="password" id="password" placeholder="********">
+            <p>Must be at least 8 characters long</p>
+            </div>
+            <div class="checkbox">
+            <input type="checkbox" id="agree">
+            <label for="checkbox">I agree to the <span>Terms of Service</span> and <span>Privacy Policy</span> of the SDU Lost and Found system. </label>
+            </div>
+            <a href="sign.html">Create Account</a>
+            <p class="register">Already have an account? <span><a href="sign.html">Log In</a></span></p>
+        </form>
+    </div>
+    <script src="register.js"></script>
+</body>
+</html>

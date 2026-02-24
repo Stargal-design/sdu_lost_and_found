@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="body6">
+    <div class="container6">
+        <header>
+            <div class="header"><a href=""><img src="SDU_Logo-removebg-preview.png" alt=""></a>
+            <p>SDU <span>Lost & Found</span></p></div>
+                <nav>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="report.html">Report Item</a>
+                    <a href="view report.html">Browse Items</a>
+                    <a href="claim.html">Claim Found Item</a>
+                    <a href="Index.html" class="sign">Logout </a>
+                </nav>
+        </header>
+
+<div class="newreport">
+    <h3>Submit a New Report</h3>
+    <p>Please provide as much detail as possible to help reunite the item with its rightful owner.</p>
+    <form action="" class="reportform">
+        <h4>Reporting status</h4>
+        <div class="status">
+            <a href="">Lost Item</a>
+            <a href="" class="f">Found Item</a>
+        </div>
+
+        <div class="firstform">
+            <div class="category">
+            <label for="Item Name">Item Name</label>
+            <input type="text" placeholder="e.g. iPhone 13 pro">
+            </div>
+            <div class="category">
+                <label for="Category">Category</label>
+                <select name="Category" id="Category">
+                    <option value="1">Select Category</option>
+                    <option value="2">Electronics</option>
+                    <option value="3">Clothing</option>
+                    <option value="4">Accessories</option>
+                    <option value="5">Documents</option> 
+                    <option value="6">Other</option>   
+                </select>
+            </div>
+        </div>
+
+        <div class="category">
+            <label for="Description">Description</label>
+            <textarea name="Description" id="Description" cols="30" rows="10" placeholder="provide details like color, unique marks, brand,...."></textarea>
+        </div>
+
+        <div class="firstform">
+            <div class="category">
+            <label for="Location">Location Lost/Found</label>
+            <input type="text" placeholder="e.g. SDU Library">
+            </div>
+            <div class="category">
+                <label for="Date">Date</label>
+                <input type="date" name="Date" id="Date">
+            </div>
+        </div>
+
+        <div class="category">
+            <label for="Image">Upload Image (Optional)</label>
+            <input type="file" name="Image" id="Image">
+        </div>
+        <a href="#" id="submitReport">▶ Submit Report</a>
+    </form>
+</div>
+    </div>
+    <footer>&copy; 2026 Lost & Found Registry. All rights reserved.</footer>
+    <script src="report.js"></script>
+</body>
+</html>
